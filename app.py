@@ -31,6 +31,9 @@ def predict_datapoint():
       print(pred_df)
       predict_pipeline=PredictPipeline()
       results=predict_pipeline.predict(pred_df)
-      
+      return render_template('home.html', results=results[0])
+    except Exception:
+      return "<pre>" + traceback.format_exc() + "</pre>", 500
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5001, debug=True)
