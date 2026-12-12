@@ -1,13 +1,13 @@
 pandas
 numpy
 scikit-learn
-catboost
-xgboost-cpu
+#catboost
+#xgboost-cpu
 dill
 flask
 #flask
 #pandas
 #numpy
 #scikit-learn
-dill
+#dill
 #-e .
