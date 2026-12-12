@@ -1,0 +1,7 @@
+notebook/
+catboost_info/
+logs/
+venv/
+.venv/
+mlprojects.egg-info/
+artifacts/*.csv
